@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Kunal%20Anand&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Founder%20%C2%B7%20Kunal%20Anand%20Studios&descAlignY=58&descSize=18" width="100%" alt="Kunal Anand" />
 
-<a href="https://kunalanandstudios.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=8B7CF6&center=true&vCenter=true&width=620&lines=Websites+that+bring+in+enquiries;Real-estate+sites%2C+landing+pages+%26+apps;Reels%2C+brand+ads+%26+motion+graphics;Meta+ads+that+fill+your+pipeline" alt="What I build" /></a>
+<a href="https://kunalanandstudios.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=8B7CF6&center=true&vCenter=true&width=620&lines=Filmmaker%2C+VFX+%26+3D+Animation;Film+Composer+%26+Sound+Designer;Video+Editing+%26+Motion+Graphics;Meta+%26+Google+Ads;Web%2C+SEO%2C+UI%2FUX+%26+Apps" alt="What I build" /></a>
 
 <p>
   <a href="https://kunalanandstudios.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kunalanandstudios.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -16,11 +16,12 @@
 
 ## About me
 
-I run **Kunal Anand Studios**, a creative studio from India. I build websites and apps, and I make the content and ads that send people to them.
+I run **Kunal Anand Studios**, a creative studio from India. Film, music, design, ads, websites and apps, all under one roof.
 
+- 🎬 Filmmaker, VFX artist and 3D animator. I also compose the score and design the sound
 - 🏠 Built **6 live real-estate agency websites** (Patna, Bengaluru, Gurugram, Mumbai, Jaipur, Goa) on one shared engine
-- 🎬 Reels, brand ads and motion graphics, made in code and in the edit suite
-- 📈 Meta ads and social media management for local businesses
+- 📈 Meta and Google ads, plus social media management, for local businesses
+- 📱 Websites, SEO, UI/UX design, and Android & iOS apps
 - ⚡ Quote within 24 hours. Reach me on [Instagram](https://instagram.com/kunalanand.89) or [email](mailto:kunal09xyz@gmail.com)
 
 ## Featured work
@@ -43,18 +44,30 @@ Source code: [kunalanand-studios](https://github.com/kunal0989anand/kunalanand-s
 
 ## Services
 
-| Service | |
-|---|---|
-| Websites & landing pages | Fast, mobile-first, built to get enquiries |
-| Real-estate websites | Listings, filters, map view, WhatsApp enquiry |
-| Reels & brand ads | Short-form video, motion graphics, product promos |
-| Meta ads | Campaign setup and weekly management |
-| Social media | Monthly content and page management |
+| | Service | What you get |
+|:---:|---|---|
+| 🎥 | **Filmmaker, VFX & 3D Animation** | Ad films, brand stories, VFX shots, 3D product and character animation |
+| 🎼 | **Film Composer & Sound Designer** | Original background scores, jingles, sound effects and mixing |
+| ▶️ | **Video Editing & Motion Graphics** | Reels, YouTube edits, titles, animated logos and explainers |
+| 📈 | **Performance Marketing** | Meta & Google Ads: campaign setup, targeting, weekly optimisation |
+| 📲 | **Social Media Management** | Content calendar, posting and page growth every month |
+| 🌐 | **Web & SEO** | Website development, landing pages, real-estate sites and on-page SEO |
+| ✏️ | **UI/UX Design** | Wireframes, app and website design, design systems in Figma |
+| 📱 | **Android & iOS App Development** | Mobile apps from design to Play Store and App Store |
 
 ## Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,threejs,vercel,git,github,figma,ps,ae,pr&perline=12" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,threejs,vercel,git,github,androidstudio&perline=9" alt="Dev tools" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,blender&perline=9" alt="Design tools" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
+  <img src="https://img.shields.io/badge/FL%20Studio-F68B1E?style=for-the-badge" alt="FL Studio" />
+  <img src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads" />
+  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" />
 </p>
 
 ## GitHub activity
